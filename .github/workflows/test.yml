@@ -1,0 +1,33 @@
+name: Test workflow
+on:
+  workflow_dispatch:
+
+jobs:
+  calculate-and-send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.REPOSITORY }}
+          ref: ${{ vars.REF }}
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v3
+        with:
+          version: '0.5.4'
+
+      - name: Run script
+        env:
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SENDER: ${{ secrets.SENDER }}
+          RECEIVER: ${{ secrets.RECEIVER }}
+          SENDER_PASSWORD: ${{ secrets.SENDER_PASSWORD }}
+        run: |
+          uv run main.py \
+            --smtp_server ${{ secrets.SMTP_SERVER }} \
+            --smtp_port ${{ secrets.SMTP_PORT }} \
+            --sender ${{ secrets.SENDER }} \
+            --receiver ${{ secrets.RECEIVER }} \
+            --sender_password ${{ secrets.SENDER_PASSWORD }} 

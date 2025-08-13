@@ -1,9 +1,11 @@
 # self-mailer
 A tool for sending emails to yourself for verification or reminders.
 
+![效果展示](./assets/basic.png)
+
 ## 开发规划
-1. 每月发一封固定格式的email
-2. 使用LLM发email
+- [x] 每月发一封固定格式的email
+- [ ] 使用LLM发email，增添email的样式
 
 ## 环境变量
 
