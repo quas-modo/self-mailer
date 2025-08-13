@@ -17,6 +17,9 @@ A tool for sending emails to yourself for verification or reminders.
 | SENDER_PASSWORD | ✅ | str | The password of the sender account. Note that it's not necessarily the password for logging in the e-mail client, but the authentication code for SMTP service. Ask your email provider for this.   | abcdefghijklmn |
 | RECEIVER | ✅ | str | The e-mail address that receives the paper list. | abc@outlook.com |
 
+在这里设置仓库的私有环境变量：
+![repository secrets](./assets/repository_secrets.png)
+
 [qq邮箱SMTP/IMTP服务](https://wx.mail.qq.com/list/readtemplate?name=app_intro.html#/agreement/authorizationCode): 在设置中找到授权码，授权码是QQ邮箱用于登录第三方客户端/服务的专用密码，适用于登录以下服务：POP3/IMAP/SMTP/Exchange/CardDAV/CalDAV 服务，
 
 ## ❤️ Acknowledgement
