@@ -5,7 +5,8 @@ A tool for sending emails to yourself for verification or reminders.
 
 ## 开发规划
 - [x] 每月发一封固定格式的email
-- [ ] 使用LLM发email，增添email的样式
+- [ ] 使用LLM发email
+- [ ] 增添email的样式
 
 ## 环境变量
 
@@ -20,7 +21,10 @@ A tool for sending emails to yourself for verification or reminders.
 在这里设置仓库的私有环境变量：
 ![repository secrets](./assets/repository_secrets.png)
 
-[qq邮箱SMTP/IMTP服务](https://wx.mail.qq.com/list/readtemplate?name=app_intro.html#/agreement/authorizationCode): 在设置中找到授权码，授权码是QQ邮箱用于登录第三方客户端/服务的专用密码，适用于登录以下服务：POP3/IMAP/SMTP/Exchange/CardDAV/CalDAV 服务，
+[qq邮箱SMTP/IMTP服务](https://wx.mail.qq.com/list/readtemplate?name=app_intro.html#/agreement/authorizationCode): 在设置中找到授权码，授权码是QQ邮箱用于登录第三方客户端/服务的专用密码，适用于登录以下服务：POP3/IMAP/SMTP/Exchange/CardDAV/CalDAV 服务
+
+## github workflow
+[github workflow](https://docs.github.com/en/actions/how-tos/write-workflows)
 
 ## ❤️ Acknowledgement
 - [zotero-arxiv-daily](https://github.com/TideDra/zotero-arxiv-daily)
